@@ -1,13 +1,13 @@
 #!/bin/bash
 
 CACHE_DIR="$HOME/.cache/thumbnails"
-MAX_SIZE=4294967296  # 4GB in bytes
+MAX_SIZE=6442450900  # 6GB in bytes
 
 Get current cache size
 current_size=$(du -sb "$CACHE_DIR" | cut -f1)
 
 if (( current_size > MAX_SIZE )); then
-    echo "Thumbnails cache exceeds 40GB. Deleting all..."
+    echo "Thumbnails cache exceeds 6GB. Deleting all..."
     rm -rf "${CACHE_DIR:?}/"*
 fi
 

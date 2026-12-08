@@ -46,6 +46,15 @@ case $1 in
   low+)
     set_freq 2300000
     ;;
+  low++)
+    set_freq 2500000
+    ;;
+  mid--)
+    set_freq 2600000
+    ;;
+  mid-)
+    set_freq 2700000
+    ;;
   mid)
     set_freq 2900000
     ;;
@@ -76,8 +85,8 @@ case $1 in
     echo "  min       – 1.6 GHz (для нод, коли сплю)"
     echo "  low       – 2.1 GHz (легке навантаження, браузер, базові задачі)"
     echo "  low+      – 2.3 GHz (браузер у 2 вікна)"
+    echo "  mid-      – 2.7 GHz (для гри WoL)"
     echo "  mid       – 2.9 GHz (баланс між швидкодією і температурою)"
-    echo "  mid+      – 3.2 GHz (оптимально для двох людей за одним ПК)"
     echo "  mid+      – 3.2 GHz"
     echo "  mid++     – 3.3 GHz (The Sims 4)"
     echo "  high-     – 3.4 GHz"
